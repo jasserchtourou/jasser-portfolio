@@ -10,7 +10,6 @@ import { skills } from '@/src/data/skills';
 import { homeProjects, projects } from '@/src/data/projects';
 
 export function SelectedWork() {
-  const [sentry, ...rest] = homeProjects;
   return (
     <section id="work" aria-labelledby="work-title" className="py-24 sm:py-32">
       <div className="page">
@@ -21,12 +20,16 @@ export function SelectedWork() {
           intro="An LLM governance gateway, multi-tenant RAG in production, ML services with live data, and client work shipped with Kamka IT."
         />
         <div className="mt-14 grid gap-5 lg:grid-cols-2">
-          <div className="lg:col-span-2">
-            <ProjectCard project={sentry} wide sizes="(min-width: 1024px) 55vw, 100vw" />
-          </div>
-          {rest.map((p) => (
-            <ProjectCard key={p.slug} project={p} />
-          ))}
+          {/* Projects with a case study page get the wide card. */}
+          {homeProjects.map((p) =>
+            p.caseStudy ? (
+              <div key={p.slug} className="lg:col-span-2">
+                <ProjectCard project={p} wide sizes="(min-width: 1024px) 55vw, 100vw" />
+              </div>
+            ) : (
+              <ProjectCard key={p.slug} project={p} />
+            ),
+          )}
         </div>
         <div className="mt-10" data-reveal>
           <Link href="/projects" className="btn-ghost">

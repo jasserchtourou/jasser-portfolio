@@ -5,6 +5,7 @@ Portfolio site: [jasser-portfolio-topaz.vercel.app](https://jasser-portfolio-top
 - `/`: hero, RouteFlow flagship, selected work, about, experience, skills, education, contact
 - `/work/routeflow`: flagship case study with a panoramic 3D ring and an animated architecture walkthrough
 - `/work/sentrymesh`: case study of the LLM security gateway
+- `/work/arena`: case study of the Allianz Arena seat finder (fan-made 3D ticketing demo) with a demo video
 - `/projects`: all projects
 
 ## Stack
@@ -48,6 +49,7 @@ Editable copy lives in `content/*.json` and is managed from the **back office** 
 | `content/projects.json` | project cards (order, home-page flag, media, links) | `/admin/projects` |
 | `src/data/routeflow.js` | RouteFlow facts, features, lessons | code |
 | `src/data/sentrymesh.js` | SentryMesh case study | code |
+| `src/data/arena.js` | Allianz Arena seat finder case study | code |
 
 Rule: no invented facts or metrics.
 
@@ -132,7 +134,9 @@ instead. Note that a share link is public: anyone who has it can see the stats, 
 ```bash
 node scripts/optimize-images.mjs <RouteFlowDir> <slidesPngDir>   # WebP conversions
 node scripts/capture-laforet.mjs                                  # La Forêt screenshots
-node scripts/capture-arena.mjs http://localhost:5173 [pngDir]     # Arena seat finder (its dev server running, real GPU)
+node scripts/capture-arena.mjs http://localhost:5173 [pngDir]     # Arena seat finder screenshots (its dev server running, real GPU)
+node scripts/record-arena-demo.mjs http://localhost:5173 <outDir> # Arena demo recording (.webm), then:
+ffmpeg -i <outDir>/<file>.webm -vf scale=1280:-2 -c:v libx264 -crf 26 -pix_fmt yuv420p -movflags +faststart -an public/videos/arena-demo.mp4
 node scripts/capture-routeflow.mjs http://localhost:3000 <siteId>  # RouteFlow (docker compose up + seed first)
 node scripts/og-images.mjs                                        # public/og/*.png (1200×630)
 node scripts/portfolio-pdf.mjs <out.pdf>                          # 10-page PDF portfolio from content/ + src/data

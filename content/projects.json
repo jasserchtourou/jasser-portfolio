@@ -60,6 +60,32 @@
       "home": true
     },
     {
+      "slug": "allianz-arena-seat-finder",
+      "title": "Allianz Arena Seat Finder",
+      "tagline": "3D stadium ticketing demo: pick a seat, see the view from it, check out",
+      "summary": "An unofficial, fan-made ticketing demo around a procedural, night-lit Allianz Arena: 8,472 instanced seats in 72 blocks, a glowing ETFE facade and the surrounding Fröttmaning area. Hover a block for price and free seats, fly into it, pick seats in 3D or on a 2D seat map (“best N together”), preview the first-person view from any seat and run through a demo checkout that issues e-tickets. Fixtures, prices and availability are sample data; not affiliated with FC Bayern.",
+      "kind": "Solo project · fan-made demo",
+      "year": "2026",
+      "stack": [
+        "React 18",
+        "TypeScript",
+        "Vite",
+        "three.js",
+        "React Three Fiber",
+        "drei",
+        "postprocessing"
+      ],
+      "video": {
+        "src": "/videos/arena-demo.mp4",
+        "poster": "/images/arena/poster.webp",
+        "title": "Allianz Arena seat finder demo",
+        "duration": "1:14"
+      },
+      "caseStudy": "/work/arena",
+      "repo": "https://github.com/jasserchtourou/fcb_allianz_arena_app",
+      "home": true
+    },
+    {
       "slug": "plug-chat",
       "title": "Plug&Chat",
       "tagline": "Multi-tenant RAG knowledge base for voice assistants, built at Plug&Plai",
@@ -99,29 +125,6 @@
       },
       "live": "https://laforet.charmehotels.com.tn",
       "home": true
-    },
-    {
-      "slug": "allianz-arena-seat-finder",
-      "title": "Allianz Arena Seat Finder",
-      "tagline": "3D stadium ticketing demo: pick a seat, see the view from it, check out",
-      "summary": "An unofficial, fan-made ticketing demo around a procedural, night-lit Allianz Arena: about 8,000 instanced seats in 72 blocks, a glowing ETFE facade and the surrounding Fröttmaning area. Hover a block for price and free seats, fly into it, pick seats in 3D or on a 2D seat map (“best N together”), preview the first-person view from any seat and run through a demo checkout that issues e-tickets. Fixtures, prices and availability are sample data; not affiliated with FC Bayern.",
-      "kind": "Solo project · fan-made demo",
-      "year": "2026",
-      "stack": [
-        "React 18",
-        "TypeScript",
-        "Vite",
-        "three.js",
-        "React Three Fiber",
-        "drei",
-        "postprocessing"
-      ],
-      "image": {
-        "aspect": "video",
-        "src": "/images/arena/hover-1600.webp",
-        "alt": "3D Allianz Arena at night with a tooltip over block 319 showing its price and free seats"
-      },
-      "repo": "https://github.com/jasserchtourou/fcb_allianz_arena_app"
     },
     {
       "slug": "db-delay-prediction",
