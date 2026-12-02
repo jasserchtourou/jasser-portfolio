@@ -203,12 +203,12 @@ export default function SentryMeshPage() {
       <section aria-label="Next case study" className="border-t border-line/[0.08] py-20">
         <div className="page flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center" data-reveal>
           <div>
-            <p className="eyebrow !text-flow">Next case study</p>
-            <p className="mt-3 font-display text-3xl font-semibold sm:text-4xl">RouteFlow</p>
-            <p className="mt-2 text-muted">Logistics platform, agentic RAG assistant and a live 3D warehouse twin.</p>
+            <p className="eyebrow">Next case study</p>
+            <p className="mt-3 font-display text-3xl font-semibold sm:text-4xl">Allianz Arena Seat Finder</p>
+            <p className="mt-2 text-muted">3D stadium ticketing demo: pick a seat, see the view from it, check out.</p>
           </div>
-          <Link href="/work/routeflow" className="btn-primary">
-            Open RouteFlow <ArrowRight size={16} aria-hidden="true" />
+          <Link href="/work/arena" className="btn-primary">
+            Open the case study <ArrowRight size={16} aria-hidden="true" />
           </Link>
         </div>
       </section>

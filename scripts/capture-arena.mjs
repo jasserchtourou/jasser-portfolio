@@ -2,8 +2,8 @@
 // overview, block hover, block seat map, view from seat, checkout and e-tickets.
 // Usage: start the app (cd app && npm run dev), then
 //   node scripts/capture-arena.mjs [http://localhost:5173] [rawPngDir]
-// Writes the project-card image (hover) to public/images/arena as WebP, and every step as a PNG
-// to rawPngDir if given.
+// Writes the steps used by the card and the /work/arena case study to public/images/arena as WebP
+// (1600 and 800 wide), and every step as a PNG to rawPngDir if given.
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
@@ -24,7 +24,7 @@ page.on('pageerror', (e) => console.log('page error:', e.message));
 async function shot(name) {
   const png = await page.screenshot({ type: 'png' });
   if (rawDir) fs.writeFileSync(path.join(rawDir, `${name}.png`), png);
-  if (name !== 'hover') return;
+  if (name === 'payment') return;
   for (const width of [1600, 800]) {
     const file = path.join(outDir, `${name}-${width}.webp`);
     const info = await sharp(png).resize({ width }).webp({ quality: 82 }).toFile(file);

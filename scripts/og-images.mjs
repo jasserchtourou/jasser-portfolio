@@ -32,6 +32,14 @@ const cards = [
     accent: '#22d3ee',
     image: '/images/sentrymesh/architecture-800.webp',
   },
+  {
+    file: 'arena.png',
+    eyebrow: 'Case study · fan-made demo',
+    title: 'Arena Seat Finder',
+    sub: '3D stadium ticketing · view from any seat · React Three Fiber',
+    accent: '#ff2d55',
+    image: '/images/arena/hover-800.webp',
+  },
 ];
 
 const html = (c, img) => `<!doctype html><html><head><meta charset="utf-8">

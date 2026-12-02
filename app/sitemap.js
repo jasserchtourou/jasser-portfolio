@@ -1,7 +1,7 @@
 import { SITE_URL } from '@/src/data/profile';
 
 export default function sitemap() {
-  const routes = ['', '/projects', '/work/routeflow', '/work/sentrymesh'];
+  const routes = ['', '/projects', '/work/routeflow', '/work/sentrymesh', '/work/arena'];
   return routes.map((route) => ({
     url: `${SITE_URL}${route}`,
     changeFrequency: 'monthly',
