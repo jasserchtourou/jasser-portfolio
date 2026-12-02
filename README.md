@@ -132,6 +132,7 @@ instead. Note that a share link is public: anyone who has it can see the stats, 
 ```bash
 node scripts/optimize-images.mjs <RouteFlowDir> <slidesPngDir>   # WebP conversions
 node scripts/capture-laforet.mjs                                  # La Forêt screenshots
+node scripts/capture-arena.mjs http://localhost:5173 [pngDir]     # Arena seat finder (its dev server running, real GPU)
 node scripts/capture-routeflow.mjs http://localhost:3000 <siteId>  # RouteFlow (docker compose up + seed first)
 node scripts/og-images.mjs                                        # public/og/*.png (1200×630)
 node scripts/portfolio-pdf.mjs <out.pdf>                          # 10-page PDF portfolio from content/ + src/data
